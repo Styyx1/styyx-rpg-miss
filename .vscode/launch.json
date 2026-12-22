@@ -1,0 +1,17 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Skyrim Proton (attach only)",
+            "type": "cppdbg",
+            "request": "attach",
+            "program": "/mnt/devnvme/ModlistTesting/GameRoot/SkyrimSE.exe",
+            "processId": "${command:pickProcess}",
+            "MIMode": "gdb",
+            "miDebuggerPath": "/usr/bin/gdb",
+            "logging": {
+                "engineLogging": true
+            }
+        }
+    ]
+}

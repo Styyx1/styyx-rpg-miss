@@ -1,9 +1,8 @@
-modname = "PlaceHolder"
-license = "PlaceHolder"
-description = "PlaceHolder"
+modname = "styyx-rpg-miss"
+license = "proprietary"
+description = "makes attacks and spells miss based on the blindness AV"
 modversion = "1.0.0"
 
 [Configs]
-#rex_toml = true
-#use-fui = true
-#use-hook-utils = true
+rex_toml = true
+use-hook-utils = true
